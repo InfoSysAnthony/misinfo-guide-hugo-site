@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Election Misinformation Desk"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "A page for checking political images that may be fake or recycled."
